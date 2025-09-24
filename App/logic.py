@@ -59,11 +59,8 @@ def load_neighborhoods_data(catalog, filename):
     tamanio = al.size(catalog['neighbothoods'])
     return tamanio
 
-def req_1(catalog):
-    """
-    Retorna el resultado del requerimiento 1
-    """
-   def req_1(catalog,cantidad_de_pasajeros):
+
+def req_1(catalog,cantidad_de_pasajeros):
     """
     Retorna el resultado del requerimiento 1
     p es pomedio
